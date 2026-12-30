@@ -1,0 +1,11 @@
+{
+ "leaky": {
+  "auc": 0.968,
+  "sd_over_repeats": 0.004
+ },
+ "leakfree": {
+  "auc": 0.547,
+  "sd_over_repeats": 0.026
+ },
+ "edges_selected_on_everyone": 517
+}

@@ -1,0 +1,79 @@
+{
+ "Logistic regression | leaky": {
+  "auc_averaged_scores": 0.9436998680069043,
+  "lo": 0.9093296273733374,
+  "hi": 0.9702571327038277,
+  "mean_auc_over_repeats": 0.942806376281856,
+  "sd_repeats": 0.0036311553754791582
+ },
+ "Logistic regression | correct": {
+  "auc_averaged_scores": 0.5762006295055335,
+  "lo": 0.48852167732764745,
+  "hi": 0.6595238095238094,
+  "mean_auc_over_repeats": 0.5723322164686769,
+  "sd_repeats": 0.019570653705749994
+ },
+ "Linear SVM | leaky": {
+  "auc_averaged_scores": 0.9723322164686771,
+  "lo": 0.952170271093512,
+  "hi": 0.9877195654381156,
+  "mean_auc_over_repeats": 0.970281246827089,
+  "sd_repeats": 0.0036585903823440234
+ },
+ "Linear SVM | correct": {
+  "auc_averaged_scores": 0.561326022946492,
+  "lo": 0.47339196872778966,
+  "hi": 0.6456493044979186,
+  "mean_auc_over_repeats": 0.5498020103563814,
+  "sd_repeats": 0.028013141605688862
+ },
+ "Ridge | leaky": {
+  "auc_averaged_scores": 0.9720276170169561,
+  "lo": 0.9528873489694385,
+  "hi": 0.9872080921921007,
+  "mean_auc_over_repeats": 0.9709310589907606,
+  "sd_repeats": 0.003038217302567142
+ },
+ "Ridge | correct": {
+  "auc_averaged_scores": 0.5438623210478221,
+  "lo": 0.4545080718854706,
+  "hi": 0.6286463092699767,
+  "mean_auc_over_repeats": 0.5343182048938979,
+  "sd_repeats": 0.028261702762506072
+ },
+ "Random forest | leaky": {
+  "auc_averaged_scores": 0.8630825464514164,
+  "lo": 0.8035333536399635,
+  "hi": 0.9123845060412225,
+  "mean_auc_over_repeats": 0.8562645953903949,
+  "sd_repeats": 0.011479490176848982
+ },
+ "Random forest | correct": {
+  "auc_averaged_scores": 0.5502589095339628,
+  "lo": 0.45729642603309983,
+  "hi": 0.6327596710325921,
+  "mean_auc_over_repeats": 0.5485988425220835,
+  "sd_repeats": 0.02136111324072489
+ },
+ "Neural network | leaky": {
+  "auc_averaged_scores": 0.9713676515382272,
+  "lo": 0.9514646156970251,
+  "hi": 0.9874124276576302,
+  "mean_auc_over_repeats": 0.9675601583917149,
+  "sd_repeats": 0.003473339117290546
+ },
+ "Neural network | correct": {
+  "auc_averaged_scores": 0.5797542897756117,
+  "lo": 0.4919750736115342,
+  "hi": 0.6647375368057671,
+  "mean_auc_over_repeats": 0.5666768199817241,
+  "sd_repeats": 0.025416682266705758
+ },
+ "Age, sex and motion only | correct": {
+  "auc_averaged_scores": 0.5224895928520662,
+  "lo": 0.43455807696212817,
+  "hi": 0.606169408061732,
+  "mean_auc_over_repeats": 0.5218194740582801,
+  "sd_repeats": 0.017367761077154032
+ }
+}

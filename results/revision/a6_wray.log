@@ -1,0 +1,12 @@
+alpha 0.5 t=z 0.674  i=m 1.271  m^2 1.616  1+i*t 1.857  ratio 0.8699
+alpha 0.05 t=z 1.960  i=m 2.338  m^2 5.465  1+i*t 5.582  ratio 0.9791
+alpha 0.01 t=z 2.576  i=m 2.892  m^2 8.363  1+i*t 8.449  ratio 0.9898
+alpha 0.001 t=z 3.291  i=m 3.554  m^2 12.634  1+i*t 12.696  ratio 0.9951
+alpha 0.0005 t=z 3.481  i=m 3.733  m^2 13.937  1+i*t 13.995  ratio 0.9959
+54 settings: code vs my F1 2.220446049250313e-16 | AUC F1 - Wray: mean abs 0.00301 max 0.02812 | R2: max diff 0.0508 | MAE to observed: F1 0.0779 Wray 0.0752
+200 2000 0.01 R2 sign-weighted sim 0.464 F1 0.466 | correlation-weighted sim 0.466 Wray 0.458 || AUC sign 0.904 F1 0.907 | corr-weighted 0.905 Wray 0.903
+200 12880 0.001 R2 sign-weighted sim 0.451 F1 0.465 | correlation-weighted sim 0.452 Wray 0.450 || AUC sign 0.897 F1 0.906 | corr-weighted 0.897 Wray 0.900
+500 1000 0.01 R2 sign-weighted sim 0.148 F1 0.145 | correlation-weighted sim 0.149 Wray 0.145 || AUC sign 0.720 F1 0.720 | corr-weighted 0.721 Wray 0.719
+100 1000 0.05 R2 sign-weighted sim 0.732 F1 0.743 | correlation-weighted sim 0.736 Wray 0.736 || AUC sign 0.990 F1 0.992 | corr-weighted 0.991 Wray 0.991
+800 2000 0.001 R2 sign-weighted sim 0.034 F1 0.031 | correlation-weighted sim 0.034 Wray 0.031 || AUC sign 0.602 F1 0.600 | corr-weighted 0.602 Wray 0.599
+three cohorts: 1/mean sq feature corr (incl diagonal) 104.0 ; 1/var(G_ij) 1033.9

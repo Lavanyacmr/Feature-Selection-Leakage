@@ -1,0 +1,9 @@
+{
+ "correct": 0.4434087882822903,
+ "a scaling": 0.4434087882822903,
+ "b tuning": 0.4673768308921438,
+ "c harmonisation": 0.27163781624500666,
+ "d selection": 0.9900133155792277,
+ "e harmonisation + selection": 0.9820239680426099,
+ "f all four": 0.9820239680426099
+}

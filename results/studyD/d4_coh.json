@@ -1,0 +1,79 @@
+{
+ "Logistic regression | leaky": {
+  "auc_averaged_scores": 0.992676431424767,
+  "lo": 0.9760319573901465,
+  "hi": 1.0,
+  "mean_auc_over_repeats": 0.992676431424767,
+  "sd_repeats": 0.0
+ },
+ "Logistic regression | correct": {
+  "auc_averaged_scores": 0.4640479360852197,
+  "lo": 0.3608521970705726,
+  "hi": 0.5679427430093208,
+  "mean_auc_over_repeats": 0.4640479360852197,
+  "sd_repeats": 0.0
+ },
+ "Linear SVM | leaky": {
+  "auc_averaged_scores": 0.9893475366178429,
+  "lo": 0.9707057256990679,
+  "hi": 1.0,
+  "mean_auc_over_repeats": 0.9893475366178428,
+  "sd_repeats": 1.1102230246251565e-16
+ },
+ "Linear SVM | correct": {
+  "auc_averaged_scores": 0.44940079893475365,
+  "lo": 0.34818575233022636,
+  "hi": 0.5492676431424767,
+  "mean_auc_over_repeats": 0.4494007989347536,
+  "sd_repeats": 5.551115123125783e-17
+ },
+ "Ridge | leaky": {
+  "auc_averaged_scores": 0.9900133155792277,
+  "lo": 0.9720372836218375,
+  "hi": 1.0,
+  "mean_auc_over_repeats": 0.9900133155792277,
+  "sd_repeats": 0.0
+ },
+ "Ridge | correct": {
+  "auc_averaged_scores": 0.4434087882822903,
+  "lo": 0.342193741677763,
+  "hi": 0.5452729693741678,
+  "mean_auc_over_repeats": 0.44340878828229024,
+  "sd_repeats": 5.551115123125783e-17
+ },
+ "Random forest | leaky": {
+  "auc_averaged_scores": 0.9720372836218375,
+  "lo": 0.9427430093209055,
+  "hi": 0.9940079893475366,
+  "mean_auc_over_repeats": 0.9694074567243677,
+  "sd_repeats": 0.0041509863326975585
+ },
+ "Random forest | correct": {
+  "auc_averaged_scores": 0.49067909454061254,
+  "lo": 0.3854693741677763,
+  "hi": 0.5985685752330225,
+  "mean_auc_over_repeats": 0.4892143808255659,
+  "sd_repeats": 0.026650375889112073
+ },
+ "Neural network | leaky": {
+  "auc_averaged_scores": 0.992676431424767,
+  "lo": 0.9760319573901465,
+  "hi": 1.0,
+  "mean_auc_over_repeats": 0.9916777629826898,
+  "sd_repeats": 0.002002877357721894
+ },
+ "Neural network | correct": {
+  "auc_averaged_scores": 0.44540612516644473,
+  "lo": 0.34618841544607193,
+  "hi": 0.5472869507323568,
+  "mean_auc_over_repeats": 0.44127829560585885,
+  "sd_repeats": 0.02402493617390811
+ },
+ "Age and motion only | correct": {
+  "auc_averaged_scores": 0.4826897470039947,
+  "lo": 0.38412117177097205,
+  "hi": 0.5972037283621837,
+  "mean_auc_over_repeats": 0.4826897470039947,
+  "sd_repeats": 0.0
+ }
+}

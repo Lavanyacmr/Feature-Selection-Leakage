@@ -1,0 +1,7 @@
+at c=0 difference: 0
+slope published: sqrt(2)*T**2*sqrt(p)*(D + S)/(sqrt(D)*(D*T + S**2 + 2*S*T)**(3/2))
+slope full     : sqrt(2)*sqrt(p)*(S + T)*(2*D*T + S**2 + 3*S*T)/(2*sqrt(D)*(D*T + S**2 + 2*S*T)**(3/2))
+slope difference: sqrt(2)*S*sqrt(p)*(2*D*T + S**2 + 4*S*T + T**2)/(2*sqrt(D)*(D*T + S**2 + 2*S*T)**(3/2))
+difference at S=0: 0
+V first-order coeff: published 4*S*T/D + 4*T**2/D | full -2*T + 2*T**2/D
+numerator expansion full: S - T*c**2 + 2*T*c

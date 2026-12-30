@@ -1,0 +1,10 @@
+{
+ "control_sex_auc": 0.894,
+ "control_age_r": 0.714,
+ "control_motion_r": 0.508,
+ "B1_fisherz_auc": 0.558,
+ "B1_leaky_selection_auc": 0.969,
+ "n_leaky_features": 517.0,
+ "expected_by_chance": 357.78,
+ "B2_fisherz_r": 0.108
+}

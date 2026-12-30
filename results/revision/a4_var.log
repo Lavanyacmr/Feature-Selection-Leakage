@@ -1,0 +1,14 @@
+order check 0.0 True
+mean of ratios [1.383 0.721 0.537] median [1.396 0.702 0.512] ratio of means [1.376 0.73  0.541] mean variance [0.0859 0.0456 0.0338]
+share of connections: ds002748 > ds005917 0.968; ds005917 > ds006731 0.782
+bootstrap 95% [[1.33, 0.67, 0.48], [1.39, 0.74, 0.54]]
+within patients [1.39 0.73 0.52] raw [0.0867 0.0459 0.0323]
+within controls [1.35 0.72 0.56] raw [0.084  0.045  0.0349]
+duration s [225. 455. 570.] volumes [ 90 182 190]
+variance relative to ds002748 [1.    0.531 0.393] 1/duration [1.    0.495 0.395] 1/volumes [1.    0.495 0.474]
+nominal band-limited dof [ 40.5  81.9 102.6] expected sampling var 1/(T-3) [0.0267 0.0127 0.01  ] left over [0.0592 0.0329 0.0237]
+FD by cohort [np.float64(0.093), np.float64(0.131), np.float64(0.135)]
+cohort 0 corr(person mean squared deviation, FD) 0.20 person range [1.23 1.33 1.57]
+cohort 1 corr(person mean squared deviation, FD) -0.13 person range [0.58 0.68 0.9 ]
+cohort 2 corr(person mean squared deviation, FD) -0.14 person range [0.44 0.49 0.65]
+people with zero connections [np.int64(0), np.int64(0), np.int64(0)] max share 0.0

@@ -1,0 +1,13 @@
+pooled 0.470 (sd 0.020, range 0.426-0.507) | within pair-weighted 0.528 (sd 0.020, 0.492-0.577) | within unweighted 0.529 | pooled after centring folds 0.523
+repeats where within > pooled 20
+patients per fold min/max 2.0 13.0
+corr fold score vs test share: mean -0.86 range -0.97 -0.63 ; fold mean score -0.917 vs training log-odds -0.786; corr 0.86 slope 1.06
+intercept-only model (training log-odds as score): pooled AUC 0.369
+within-fold bootstrap 95% 0.449 0.608
+scores >0: 0 of 4280 max -0.2072 max prob 0.448 sens 0.0 spec 1.0 penalty choices [200   0   0   0   0   0   0]
+confounds removed: pooled 0.473 within 0.535; positive calls 0
+null mean 0.440 sd 0.054; p 0.2987; two-sided-ish low tail 0.702 Brier 0.2184 base 0.2151
+threshold at training prevalence: sens 0.232 spec 0.860
+TOY null: pooled 0.420 (se 0.005) within 0.503 (se 0.005) centred 0.502
+three cohorts: sens 0.940 spec 0.041 acc 0.606 majority 0.629 [np.float64(0.38), np.float64(0.467), np.float64(0.523)] low-tail p 0.12
+severity r 0.0861 first5 0.0941 p20 0.0689 p5 0.0569

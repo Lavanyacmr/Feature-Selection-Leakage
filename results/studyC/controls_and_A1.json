@@ -1,0 +1,82 @@
+{
+ "control_sex_auc_test_on_ds002748_ds005917": [
+  0.68875,
+  0.72
+ ],
+ "sex_n": {
+  "ds002748": [
+   50,
+   16
+  ],
+  "ds005917": [
+   25,
+   18
+  ]
+ },
+ "fingerprint_identification": 1.0,
+ "fingerprint_chance": 0.007575757575757576,
+ "A1_ds002748_random_labels": [
+  {
+   "n1": 30,
+   "n0": 30,
+   "alpha": 0.05,
+   "predicted": 1.0,
+   "observed": 1.0,
+   "se": 0.0
+  },
+  {
+   "n1": 30,
+   "n0": 30,
+   "alpha": 0.01,
+   "predicted": 1.0,
+   "observed": 1.0,
+   "se": 0.0
+  },
+  {
+   "n1": 30,
+   "n0": 30,
+   "alpha": 0.001,
+   "predicted": 0.993,
+   "observed": 0.988,
+   "se": 0.001
+  }
+ ],
+ "A1_three_cohorts_random_labels": [
+  {
+   "n1": 60,
+   "n0": 60,
+   "alpha": 0.05,
+   "predicted": 0.996,
+   "observed": 0.999,
+   "se": 0.0
+  },
+  {
+   "n1": 60,
+   "n0": 60,
+   "alpha": 0.01,
+   "predicted": 0.992,
+   "observed": 0.997,
+   "se": 0.0
+  },
+  {
+   "n1": 60,
+   "n0": 60,
+   "alpha": 0.001,
+   "predicted": 0.932,
+   "observed": 0.925,
+   "se": 0.004
+  }
+ ],
+ "A1_against_real_diagnosis": [
+  {
+   "data": "Yale",
+   "predicted": 0.964,
+   "real_diagnosis_leaky_score": 0.919
+  },
+  {
+   "data": "three cohorts",
+   "predicted": 0.992,
+   "real_diagnosis_leaky_score": 0.994
+  }
+ ]
+}

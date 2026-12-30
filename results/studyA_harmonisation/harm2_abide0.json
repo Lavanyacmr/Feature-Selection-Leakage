@@ -1,0 +1,44 @@
+[
+ {
+  "data": "ABIDE",
+  "design": "equal 1/2",
+  "runs": 25,
+  "c": -0.0127,
+  "omega": 0.497,
+  "th_mean_only": 0.5,
+  "ob_mean_only": 0.4999,
+  "th_full": 0.4992,
+  "ob_full": 0.498,
+  "th_ridge": 0.4965,
+  "ob_ridge": 0.4794,
+  "se": 0.009
+ },
+ {
+  "data": "ABIDE",
+  "design": "mild",
+  "runs": 25,
+  "c": -0.0113,
+  "omega": 0.4974,
+  "th_mean_only": 0.5036,
+  "ob_mean_only": 0.5013,
+  "th_full": 0.5034,
+  "ob_full": 0.505,
+  "th_ridge": 0.5155,
+  "ob_ridge": 0.506,
+  "se": 0.0086
+ },
+ {
+  "data": "ABIDE",
+  "design": "strong",
+  "runs": 25,
+  "c": -0.0115,
+  "omega": 0.4966,
+  "th_mean_only": 0.5526,
+  "ob_mean_only": 0.5602,
+  "th_full": 0.5524,
+  "ob_full": 0.5571,
+  "th_ridge": 0.7268,
+  "ob_ridge": 0.6765,
+  "se": 0.0058
+ }
+]

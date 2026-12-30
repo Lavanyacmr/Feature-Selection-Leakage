@@ -1,0 +1,282 @@
+[
+ {
+  "data": "sim",
+  "design": "equal 1/2",
+  "clf": "mean-difference",
+  "observed": 0.5543,
+  "full": 0.5525379589795626,
+  "no_cov": 0.5538164861305152,
+  "no_var": 0.5,
+  "independent": 0.551458302393841
+ },
+ {
+  "data": "sim",
+  "design": "equal 1/2",
+  "clf": "ridge",
+  "observed": 0.5526,
+  "full": 0.5521375035489124,
+  "no_cov": 0.5534064024847262,
+  "no_var": 0.5,
+  "independent": 0.551458302393841
+ },
+ {
+  "data": "sim",
+  "design": "equal 1/3",
+  "clf": "mean-difference",
+  "observed": 0.5657,
+  "full": 0.5560626736873131,
+  "no_cov": 0.5574258264906338,
+  "no_var": 0.5,
+  "independent": 0.554911491320137
+ },
+ {
+  "data": "sim",
+  "design": "equal 1/3",
+  "clf": "ridge",
+  "observed": 0.5631,
+  "full": 0.5556356953240761,
+  "no_cov": 0.5569886084022746,
+  "no_var": 0.5,
+  "independent": 0.554911491320137
+ },
+ {
+  "data": "sim",
+  "design": "mild",
+  "clf": "mean-difference",
+  "observed": 0.5816,
+  "full": 0.5860631946759693,
+  "no_cov": 0.5893203787072245,
+  "no_var": 0.5325513960055046,
+  "independent": 0.5843118659405296
+ },
+ {
+  "data": "sim",
+  "design": "mild",
+  "clf": "ridge",
+  "observed": 0.583,
+  "full": 0.5854137360780107,
+  "no_cov": 0.5886471828009465,
+  "no_var": 0.5323024423776801,
+  "independent": 0.5843118659405296
+ },
+ {
+  "data": "sim",
+  "design": "moderate",
+  "clf": "mean-difference",
+  "observed": 0.6624,
+  "full": 0.6681816607657978,
+  "no_cov": 0.6805166159043722,
+  "no_var": 0.6218551174744709,
+  "independent": 0.664920383567936
+ },
+ {
+  "data": "sim",
+  "design": "moderate",
+  "clf": "ridge",
+  "observed": 0.6696,
+  "full": 0.6669734070432248,
+  "no_cov": 0.6792339916287667,
+  "no_var": 0.6209524362067316,
+  "independent": 0.664920383567936
+ },
+ {
+  "data": "sim",
+  "design": "strong",
+  "clf": "mean-difference",
+  "observed": 0.8655,
+  "full": 0.8889270680096595,
+  "no_cov": 0.9289677655714672,
+  "no_var": 0.869104210001422,
+  "independent": 0.8841792786488618
+ },
+ {
+  "data": "sim",
+  "design": "strong",
+  "clf": "ridge",
+  "observed": 0.8825,
+  "full": 0.8871831550059881,
+  "no_cov": 0.9274908856410249,
+  "no_var": 0.8673102546345718,
+  "independent": 0.8841792786488618
+ },
+ {
+  "data": "abide",
+  "design": "equal 1/2",
+  "clf": "mean-difference",
+  "observed": 0.498,
+  "full": 0.49924019089717747,
+  "no_cov": 0.49924262556206445,
+  "no_var": 0.5,
+  "independent": 0.48772078407826025
+ },
+ {
+  "data": "abide",
+  "design": "equal 1/2",
+  "clf": "ridge",
+  "observed": 0.4794,
+  "full": 0.49650473311309373,
+  "no_cov": 0.49651593276451933,
+  "no_var": 0.5,
+  "independent": 0.48772078407826025
+ },
+ {
+  "data": "abide",
+  "design": "mild",
+  "clf": "mean-difference",
+  "observed": 0.505,
+  "full": 0.5033646988589151,
+  "no_cov": 0.503411626622739,
+  "no_var": 0.5035433027429794,
+  "independent": 0.5542033821400678
+ },
+ {
+  "data": "abide",
+  "design": "mild",
+  "clf": "ridge",
+  "observed": 0.506,
+  "full": 0.5154744249218279,
+  "no_cov": 0.5156901264951133,
+  "no_var": 0.51629540934148,
+  "independent": 0.5542033821400678
+ },
+ {
+  "data": "abide",
+  "design": "strong",
+  "clf": "mean-difference",
+  "observed": 0.5571,
+  "full": 0.5489191196807144,
+  "no_cov": 0.5585027528483038,
+  "no_var": 0.5491138125200408,
+  "independent": 0.9722557001344085
+ },
+ {
+  "data": "abide",
+  "design": "strong",
+  "clf": "ridge",
+  "observed": 0.6765,
+  "full": 0.7136088358088897,
+  "no_cov": 0.7497245409861053,
+  "no_var": 0.7143782762260973,
+  "independent": 0.9722557001344085
+ },
+ {
+  "data": "abide",
+  "design": "equal 1/3",
+  "clf": "mean-difference",
+  "observed": 0.4889,
+  "full": 0.4991888878759269,
+  "no_cov": 0.4991914869312275,
+  "no_var": 0.5,
+  "independent": 0.4868919678163885
+ },
+ {
+  "data": "abide",
+  "design": "equal 1/3",
+  "clf": "ridge",
+  "observed": 0.4842,
+  "full": 0.49626873577305014,
+  "no_cov": 0.49628069157256827,
+  "no_var": 0.5,
+  "independent": 0.4868919678163885
+ },
+ {
+  "data": "abide",
+  "design": "moderate",
+  "clf": "mean-difference",
+  "observed": 0.5136,
+  "full": 0.5133123419587368,
+  "no_cov": 0.5140593760996763,
+  "no_var": 0.513475327215948,
+  "independent": 0.7045060846697637
+ },
+ {
+  "data": "abide",
+  "design": "moderate",
+  "clf": "ridge",
+  "observed": 0.543,
+  "full": 0.560993937007525,
+  "no_cov": 0.5643850313492422,
+  "no_var": 0.561735072404445,
+  "independent": 0.7045060846697637
+ },
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, moderate",
+  "clf": "mean-difference",
+  "observed": 0.5195,
+  "full": 0.516706302498162,
+  "no_cov": 0.5178829619230709,
+  "no_var": 0.5098855211985174,
+  "independent": 0.7488267497783934
+ },
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, moderate",
+  "clf": "ridge",
+  "observed": 0.5487,
+  "full": 0.576744621737269,
+  "no_cov": 0.5820622159768736,
+  "no_var": 0.5455872221000975,
+  "independent": 0.7488267497783934
+ },
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, strong",
+  "clf": "mean-difference",
+  "observed": 0.5755,
+  "full": 0.5598972847802652,
+  "no_cov": 0.5738494566559124,
+  "no_var": 0.5549226260536761,
+  "independent": 0.9830084005478847
+ },
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, strong",
+  "clf": "ridge",
+  "observed": 0.7195,
+  "full": 0.7547484565250846,
+  "no_cov": 0.8002439079644132,
+  "no_var": 0.7360853600569913,
+  "independent": 0.9830084005478847
+ },
+ {
+  "data": "twelve",
+  "design": "twelve small sites, moderate",
+  "clf": "mean-difference",
+  "observed": 0.519,
+  "full": 0.5159082685861348,
+  "no_cov": 0.5168578934753493,
+  "no_var": 0.5125591094984714,
+  "independent": 0.7243864699167765
+ },
+ {
+  "data": "twelve",
+  "design": "twelve small sites, moderate",
+  "clf": "ridge",
+  "observed": 0.5505,
+  "full": 0.5678972785426596,
+  "no_cov": 0.5719085067131605,
+  "no_var": 0.553695574335127,
+  "independent": 0.7243864699167765
+ },
+ {
+  "data": "twelve",
+  "design": "twelve small sites, strong",
+  "clf": "mean-difference",
+  "observed": 0.5546,
+  "full": 0.5529458061973073,
+  "no_cov": 0.563093366661506,
+  "no_var": 0.550031742152958,
+  "independent": 0.9756330352005739
+ },
+ {
+  "data": "twelve",
+  "design": "twelve small sites, strong",
+  "clf": "ridge",
+  "observed": 0.6726,
+  "full": 0.7157776688349101,
+  "no_cov": 0.7517721887284811,
+  "no_var": 0.7049730408142209,
+  "independent": 0.9756330352005739
+ }
+]

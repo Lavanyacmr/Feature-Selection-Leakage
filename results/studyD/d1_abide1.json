@@ -1,0 +1,413 @@
+{
+ "equal": [
+  {
+   "correct": 0.5331250000000001,
+   "a scaling": 0.5325000000000001,
+   "b tuning": 0.5465625000000001,
+   "c harmonisation": 0.525,
+   "d selection": 0.9084375,
+   "e harmonisation + selection": 0.9009375000000001,
+   "f all four": 0.899375
+  },
+  {
+   "correct": 0.5403125,
+   "a scaling": 0.54125,
+   "b tuning": 0.5806250000000001,
+   "c harmonisation": 0.529375,
+   "d selection": 0.625,
+   "e harmonisation + selection": 0.65875,
+   "f all four": 0.7418750000000001
+  },
+  {
+   "correct": 0.48843749999999997,
+   "a scaling": 0.488125,
+   "b tuning": 0.5165624999999999,
+   "c harmonisation": 0.495625,
+   "d selection": 0.7203124999999999,
+   "e harmonisation + selection": 0.6915625000000001,
+   "f all four": 0.7496875000000001
+  },
+  {
+   "correct": 0.49406249999999996,
+   "a scaling": 0.49406249999999996,
+   "b tuning": 0.51125,
+   "c harmonisation": 0.4903125,
+   "d selection": 0.8753125,
+   "e harmonisation + selection": 0.875,
+   "f all four": 0.8815625
+  },
+  {
+   "correct": 0.595625,
+   "a scaling": 0.5940624999999999,
+   "b tuning": 0.6,
+   "c harmonisation": 0.5796874999999999,
+   "d selection": 0.8903125000000001,
+   "e harmonisation + selection": 0.8884375,
+   "f all four": 0.89625
+  },
+  {
+   "correct": 0.4653125,
+   "a scaling": 0.46499999999999997,
+   "b tuning": 0.46625000000000005,
+   "c harmonisation": 0.4659375,
+   "d selection": 0.8721875,
+   "e harmonisation + selection": 0.88125,
+   "f all four": 0.886875
+  },
+  {
+   "correct": 0.49812500000000004,
+   "a scaling": 0.49749999999999994,
+   "b tuning": 0.501875,
+   "c harmonisation": 0.48906249999999996,
+   "d selection": 0.8734375,
+   "e harmonisation + selection": 0.8665625,
+   "f all four": 0.86625
+  },
+  {
+   "correct": 0.5084375,
+   "a scaling": 0.508125,
+   "b tuning": 0.5103125,
+   "c harmonisation": 0.5040625,
+   "d selection": 0.6737500000000001,
+   "e harmonisation + selection": 0.6446875000000001,
+   "f all four": 0.7053125
+  },
+  {
+   "correct": 0.5925,
+   "a scaling": 0.5925,
+   "b tuning": 0.6078125,
+   "c harmonisation": 0.5953125,
+   "d selection": 0.91625,
+   "e harmonisation + selection": 0.9115625,
+   "f all four": 0.9315625
+  },
+  {
+   "correct": 0.48124999999999996,
+   "a scaling": 0.48093749999999996,
+   "b tuning": 0.49656249999999996,
+   "c harmonisation": 0.493125,
+   "d selection": 0.895625,
+   "e harmonisation + selection": 0.8825000000000001,
+   "f all four": 0.890625
+  },
+  {
+   "correct": 0.4871875,
+   "a scaling": 0.48687499999999995,
+   "b tuning": 0.48843749999999997,
+   "c harmonisation": 0.45499999999999996,
+   "d selection": 0.86,
+   "e harmonisation + selection": 0.8553125,
+   "f all four": 0.8740625
+  },
+  {
+   "correct": 0.50375,
+   "a scaling": 0.505,
+   "b tuning": 0.510625,
+   "c harmonisation": 0.526875,
+   "d selection": 0.9025000000000001,
+   "e harmonisation + selection": 0.9015625,
+   "f all four": 0.9121874999999999
+  },
+  {
+   "correct": 0.410625,
+   "a scaling": 0.4109375,
+   "b tuning": 0.4734375,
+   "c harmonisation": 0.42499999999999993,
+   "d selection": 0.5740625,
+   "e harmonisation + selection": 0.5665625,
+   "f all four": 0.6981249999999999
+  },
+  {
+   "correct": 0.5053124999999999,
+   "a scaling": 0.504375,
+   "b tuning": 0.5178125,
+   "c harmonisation": 0.5103125,
+   "d selection": 0.910625,
+   "e harmonisation + selection": 0.905625,
+   "f all four": 0.9121874999999999
+  },
+  {
+   "correct": 0.44156249999999997,
+   "a scaling": 0.4415625,
+   "b tuning": 0.4784375,
+   "c harmonisation": 0.4503125,
+   "d selection": 0.7578125,
+   "e harmonisation + selection": 0.7696874999999999,
+   "f all four": 0.7875000000000001
+  }
+ ],
+ "moderate": [
+  {
+   "correct": 0.4436514136904762,
+   "a scaling": 0.4430133928571428,
+   "b tuning": 0.4769447544642857,
+   "c harmonisation": 0.4689071800595238,
+   "d selection": 0.8767931547619048,
+   "e harmonisation + selection": 0.9054566592261906,
+   "f all four": 0.9214825148809523
+  },
+  {
+   "correct": 0.5219466145833334,
+   "a scaling": 0.5208333333333334,
+   "b tuning": 0.527710193452381,
+   "c harmonisation": 0.5362202380952381,
+   "d selection": 0.4381147693452381,
+   "e harmonisation + selection": 0.41678943452380957,
+   "f all four": 0.6988876488095238
+  },
+  {
+   "correct": 0.4788699776785714,
+   "a scaling": 0.47833519345238096,
+   "b tuning": 0.4917587425595238,
+   "c harmonisation": 0.4947284226190476,
+   "d selection": 0.8321084449404762,
+   "e harmonisation + selection": 0.8167950148809524,
+   "f all four": 0.8172367931547619
+  },
+  {
+   "correct": 0.3984747023809524,
+   "a scaling": 0.39885974702380955,
+   "b tuning": 0.4641899181547619,
+   "c harmonisation": 0.41279854910714286,
+   "d selection": 0.735688244047619,
+   "e harmonisation + selection": 0.7403534226190476,
+   "f all four": 0.764145275297619
+  },
+  {
+   "correct": 0.512504650297619,
+   "a scaling": 0.5120628720238095,
+   "b tuning": 0.5314071800595238,
+   "c harmonisation": 0.5442429315476189,
+   "d selection": 0.5251050967261905,
+   "e harmonisation + selection": 0.5907310267857143,
+   "f all four": 0.721499255952381
+  },
+  {
+   "correct": 0.4124451264880952,
+   "a scaling": 0.4121065848214286,
+   "b tuning": 0.4435537574404762,
+   "c harmonisation": 0.4425353422619048,
+   "d selection": 0.7786151413690476,
+   "e harmonisation + selection": 0.8068257068452381,
+   "f all four": 0.8112007068452382
+  },
+  {
+   "correct": 0.5412602306547619,
+   "a scaling": 0.5416192336309524,
+   "b tuning": 0.5532282366071428,
+   "c harmonisation": 0.5400399925595238,
+   "d selection": 0.5681873139880952,
+   "e harmonisation + selection": 0.49893043154761907,
+   "f all four": 0.7080180431547618
+  },
+  {
+   "correct": 0.5014322916666667,
+   "a scaling": 0.5004817708333333,
+   "b tuning": 0.5273065476190476,
+   "c harmonisation": 0.5270061383928571,
+   "d selection": 0.7763113839285714,
+   "e harmonisation + selection": 0.7755533854166667,
+   "f all four": 0.7915531994047619
+  },
+  {
+   "correct": 0.4812379092261905,
+   "a scaling": 0.4805533854166667,
+   "b tuning": 0.5067912946428571,
+   "c harmonisation": 0.5266424851190475,
+   "d selection": 0.869077380952381,
+   "e harmonisation + selection": 0.884072730654762,
+   "f all four": 0.8825279017857144
+  },
+  {
+   "correct": 0.45010044642857144,
+   "a scaling": 0.4488681175595238,
+   "b tuning": 0.4677464657738095,
+   "c harmonisation": 0.4791071428571429,
+   "d selection": 0.8440299479166666,
+   "e harmonisation + selection": 0.8685518973214286,
+   "f all four": 0.8685649181547619
+  },
+  {
+   "correct": 0.5713969494047619,
+   "a scaling": 0.5719447544642857,
+   "b tuning": 0.5713969494047619,
+   "c harmonisation": 0.5826832217261905,
+   "d selection": 0.8875130208333333,
+   "e harmonisation + selection": 0.9033975074404763,
+   "f all four": 0.9068936011904762
+  },
+  {
+   "correct": 0.4655059523809524,
+   "a scaling": 0.46562220982142855,
+   "b tuning": 0.5072535342261905,
+   "c harmonisation": 0.4733072916666667,
+   "d selection": 0.871635974702381,
+   "e harmonisation + selection": 0.8851934523809524,
+   "f all four": 0.9032273065476191
+  },
+  {
+   "correct": 0.43885137648809525,
+   "a scaling": 0.4398614211309524,
+   "b tuning": 0.4811030505952381,
+   "c harmonisation": 0.4707105654761905,
+   "d selection": 0.7836439732142857,
+   "e harmonisation + selection": 0.8019838169642858,
+   "f all four": 0.802309337797619
+  },
+  {
+   "correct": 0.5748223586309524,
+   "a scaling": 0.5763206845238095,
+   "b tuning": 0.5748223586309524,
+   "c harmonisation": 0.5238281250000001,
+   "d selection": 0.884477306547619,
+   "e harmonisation + selection": 0.8719224330357143,
+   "f all four": 0.8984886532738096
+  },
+  {
+   "correct": 0.5180013020833334,
+   "a scaling": 0.5178255208333333,
+   "b tuning": 0.5180013020833334,
+   "c harmonisation": 0.542885974702381,
+   "d selection": 0.7687127976190475,
+   "e harmonisation + selection": 0.8135584077380953,
+   "f all four": 0.8165792410714285
+  }
+ ],
+ "strong": [
+  {
+   "correct": 0.5316215728715729,
+   "a scaling": 0.5327983127983128,
+   "b tuning": 0.557137690740632,
+   "c harmonisation": 0.6246315938962999,
+   "d selection": 0.8091733429968724,
+   "e harmonisation + selection": 0.9140801926831339,
+   "f all four": 0.911407816040169
+  },
+  {
+   "correct": 0.5376107797431326,
+   "a scaling": 0.5378801182477653,
+   "b tuning": 0.5630746214569744,
+   "c harmonisation": 0.6040544994221464,
+   "d selection": 0.44837947183535415,
+   "e harmonisation + selection": 0.4056311090869914,
+   "f all four": 0.7012714491390962
+  },
+  {
+   "correct": 0.611034210887152,
+   "a scaling": 0.6120366806396218,
+   "b tuning": 0.6131387403446227,
+   "c harmonisation": 0.6713891663891665,
+   "d selection": 0.8822887161857751,
+   "e harmonisation + selection": 0.8799990695578931,
+   "f all four": 0.8779949380684675
+  },
+  {
+   "correct": 0.47372215203097556,
+   "a scaling": 0.4726927402662697,
+   "b tuning": 0.47387109622403745,
+   "c harmonisation": 0.5928394644571114,
+   "d selection": 0.873608956403074,
+   "e harmonisation + selection": 0.9520851452469099,
+   "f all four": 0.9534108293667117
+  },
+  {
+   "correct": 0.5046367113278878,
+   "a scaling": 0.5046367113278878,
+   "b tuning": 0.5085668579786227,
+   "c harmonisation": 0.6456620585297056,
+   "d selection": 0.8712507182360123,
+   "e harmonisation + selection": 0.9328341837900661,
+   "f all four": 0.9328341837900661
+  },
+  {
+   "correct": 0.6188952550717256,
+   "a scaling": 0.6182361919126625,
+   "b tuning": 0.6301834603305192,
+   "c harmonisation": 0.6609789720083837,
+   "d selection": 0.586718877527701,
+   "e harmonisation + selection": 0.5329280033691799,
+   "f all four": 0.7441091833003598
+  },
+  {
+   "correct": 0.5154896329161035,
+   "a scaling": 0.514144564585741,
+   "b tuning": 0.5194259417053535,
+   "c harmonisation": 0.6126326532944181,
+   "d selection": 0.8808448169477581,
+   "e harmonisation + selection": 0.9204284685902333,
+   "f all four": 0.920458642664525
+  },
+  {
+   "correct": 0.4904247386600328,
+   "a scaling": 0.49074039522568935,
+   "b tuning": 0.4984959403341756,
+   "c harmonisation": 0.5863165837430544,
+   "d selection": 0.8516448910566558,
+   "e harmonisation + selection": 0.9099772041683807,
+   "f all four": 0.9161915943533592
+  },
+  {
+   "correct": 0.5060666865813924,
+   "a scaling": 0.5055272015566132,
+   "b tuning": 0.5133138919903625,
+   "c harmonisation": 0.5754538435420788,
+   "d selection": 0.7835686617304264,
+   "e harmonisation + selection": 0.7859735607529725,
+   "f all four": 0.7940113399672224
+  },
+  {
+   "correct": 0.4432447536124007,
+   "a scaling": 0.44188111724876433,
+   "b tuning": 0.4432447536124007,
+   "c harmonisation": 0.5672643777790837,
+   "d selection": 0.8573448528595587,
+   "e harmonisation + selection": 0.9221993855817385,
+   "f all four": 0.9396718232747645
+  },
+  {
+   "correct": 0.4981245796686973,
+   "a scaling": 0.49770791300203066,
+   "b tuning": 0.5296989366842308,
+   "c harmonisation": 0.5918534978093801,
+   "d selection": 0.6706207191501309,
+   "e harmonisation + selection": 0.7429352999941236,
+   "f all four": 0.7404182092417386
+  },
+  {
+   "correct": 0.6010830182889007,
+   "a scaling": 0.600694101649984,
+   "b tuning": 0.6380605423987777,
+   "c harmonisation": 0.608776264585088,
+   "d selection": 0.5999445734004558,
+   "e harmonisation + selection": 0.4790282021899669,
+   "f all four": 0.6965569153069153
+  },
+  {
+   "correct": 0.6439441277676572,
+   "a scaling": 0.644872529431353,
+   "b tuning": 0.6439441277676572,
+   "c harmonisation": 0.6904885065914478,
+   "d selection": 0.823107823549,
+   "e harmonisation + selection": 0.8677642047494989,
+   "f all four": 0.8661220478867537
+  },
+  {
+   "correct": 0.431959331518155,
+   "a scaling": 0.4313465864201158,
+   "b tuning": 0.4593631042160454,
+   "c harmonisation": 0.565396605028958,
+   "d selection": 0.8384694390576743,
+   "e harmonisation + selection": 0.9188905212434624,
+   "f all four": 0.919206177809119
+  },
+  {
+   "correct": 0.5653611666111666,
+   "a scaling": 0.5653425985778927,
+   "b tuning": 0.6039925025954437,
+   "c harmonisation": 0.5984273732803145,
+   "d selection": 0.7084777069335892,
+   "e harmonisation + selection": 0.7392452645393821,
+   "f all four": 0.7784419991772933
+  }
+ ]
+}

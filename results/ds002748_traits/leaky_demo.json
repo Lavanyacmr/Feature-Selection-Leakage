@@ -1,0 +1,62 @@
+{
+ "BDI": {
+  "real_free": -0.13120521599170595,
+  "real_leaky": 0.9541846232118398,
+  "shuffled_free_mean": -0.004927138279946741,
+  "shuffled_leaky_mean": 0.9579224966221892,
+  "shuffled_leaky_p5_p95": [
+   0.9410192802860611,
+   0.9718431997775848
+  ]
+ },
+ "RRS-brooding": {
+  "real_free": -0.01723126328958102,
+  "real_leaky": 0.9651084889915508,
+  "shuffled_free_mean": 0.0636384309787028,
+  "shuffled_leaky_mean": 0.958872492334909,
+  "shuffled_leaky_p5_p95": [
+   0.9458570014497422,
+   0.9708377184004471
+  ]
+ },
+ "RRS-reflection": {
+  "real_free": -0.017783737493946777,
+  "real_leaky": 0.9530287767834414,
+  "shuffled_free_mean": -0.0020284018740058733,
+  "shuffled_leaky_mean": 0.9574767173748603,
+  "shuffled_leaky_p5_p95": [
+   0.9420192717145301,
+   0.9723127496710391
+  ]
+ },
+ "TAS-26": {
+  "real_free": -0.051933366265283123,
+  "real_leaky": 0.9586243054330212,
+  "shuffled_free_mean": 0.004190411460808235,
+  "shuffled_leaky_mean": 0.9561630716899482,
+  "shuffled_leaky_p5_p95": [
+   0.9403276785599887,
+   0.9681816222599379
+  ]
+ },
+ "ECR-anx": {
+  "real_free": -0.05587281397570063,
+  "real_leaky": 0.9557925311152127,
+  "shuffled_free_mean": 0.03164033584360823,
+  "shuffled_leaky_mean": 0.9585528811659547,
+  "shuffled_leaky_p5_p95": [
+   0.9426189481763044,
+   0.9714952275549905
+  ]
+ },
+ "ECR-avoid": {
+  "real_free": -0.2110883239853356,
+  "real_leaky": 0.9619843811909874,
+  "shuffled_free_mean": 0.011491693327448397,
+  "shuffled_leaky_mean": 0.9576524195339025,
+  "shuffled_leaky_p5_p95": [
+   0.9405183169561356,
+   0.9707922258718095
+  ]
+ }
+}

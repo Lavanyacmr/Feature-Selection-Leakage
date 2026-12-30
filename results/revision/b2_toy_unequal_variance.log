@@ -1,0 +1,6 @@
+toy, cohort variances [1, 1, 1] simulated [0.499 0.511 0.504] mean 0.504 | site-specific formula [0.501 0.508 0.505] mean 0.505
+toy, cohort variances [1.38, 0.72, 0.54] simulated [0.437 0.45  0.374] mean 0.420 | site-specific formula [0.437 0.447 0.374] mean 0.419
+toy, cohort variances [1.38, 0.72, 1.38] simulated [0.516 0.474 0.559] mean 0.516 | site-specific formula [0.519 0.473 0.565] mean 0.519
+p_e by held-out cohort: MD [2081.6  444.7  475.4] ridge [2496.3  568.7  653.5]
+mean difference site-specific prediction [0.258 0.294 0.093] mean 0.215
+ridge site-specific prediction [0.235 0.273 0.07 ] mean 0.193

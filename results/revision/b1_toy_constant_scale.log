@@ -1,0 +1,12 @@
+equal d(arg)/dc at 0: published 4.770 exact 4.770 | AUC at c=-.13: 0.213 / 0.283; c=.03: 0.554 / 0.558
+moderate d(arg)/dc at 0: published 4.497 exact 4.928 | AUC at c=-.13: 0.278 / 0.331; c=.03: 0.612 / 0.620
+strong d(arg)/dc at 0: published 3.543 exact 4.978 | AUC at c=-.13: 0.499 / 0.487; c=.03: 0.748 / 0.763
+three cohorts d(arg)/dc at 0: published 1.590 exact 1.622 | AUC at c=-.13: 0.407 / 0.429; c=.03: 0.523 / 0.525
+three cohorts 60 -0.13 simulated 0.431 (0.002) published 0.407 exact 0.429
+three cohorts 200 -0.13 simulated 0.371 (0.002) published 0.333 exact 0.372
+three cohorts 60 -0.05 simulated 0.478 (0.002) published 0.471 exact 0.474
+three cohorts 60 0.1 simulated 0.575 (0.002) published 0.560 exact 0.575
+strong 60 -0.13 simulated 0.498 (0.002) published 0.500 exact 0.497
+strong 200 -0.13 simulated 0.494 (0.002) published 0.500 exact 0.494
+strong 60 -0.05 simulated 0.533 (0.002) published 0.536 exact 0.531
+strong 60 0.1 simulated 0.606 (0.002) published 0.583 exact 0.604

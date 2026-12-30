@@ -1,0 +1,37 @@
+sim equal 1/2 c_e 0.0142 md pub 0.553 full 0.554 obs 0.554 | ridge pub 0.552 full 0.554 obs 0.553
+sim equal 1/3 c_e 0.0142 md pub 0.556 full 0.558 obs 0.566 | ridge pub 0.556 full 0.558 obs 0.563
+sim mild c_e 0.0142 md pub 0.586 full 0.589 obs 0.582 | ridge pub 0.585 full 0.588 obs 0.583
+sim moderate c_e 0.0142 md pub 0.668 full 0.674 obs 0.662 | ridge pub 0.667 full 0.673 obs 0.670
+sim strong c_e 0.0142 md pub 0.889 full 0.897 obs 0.866 | ridge pub 0.887 full 0.895 obs 0.882
+abide equal 1/2 c_e -0.0018 md pub 0.499 full 0.499 obs 0.498 | ridge pub 0.497 full 0.497 obs 0.479
+abide mild c_e -0.0004 md pub 0.503 full 0.503 obs 0.505 | ridge pub 0.515 full 0.515 obs 0.506
+abide strong c_e -0.0006 md pub 0.549 full 0.549 obs 0.557 | ridge pub 0.714 full 0.713 obs 0.676
+abide equal 1/3 c_e -0.0018 md pub 0.499 full 0.499 obs 0.489 | ridge pub 0.496 full 0.496 obs 0.484
+abide moderate c_e -0.0004 md pub 0.513 full 0.513 obs 0.514 | ridge pub 0.561 full 0.561 obs 0.543
+five five sites, unequal sizes, moderate c_e 0.0185 md pub 0.517 full 0.518 obs 0.519 | ridge pub 0.577 full 0.580 obs 0.549
+five five sites, unequal sizes, strong c_e 0.0181 md pub 0.560 full 0.563 obs 0.576 | ridge pub 0.755 full 0.764 obs 0.720
+twelve twelve small sites, moderate c_e 0.0074 md pub 0.516 full 0.516 obs 0.519 | ridge pub 0.568 full 0.569 obs 0.550
+twelve twelve small sites, strong c_e 0.0081 md pub 0.553 full 0.554 obs 0.555 | ridge pub 0.716 full 0.720 obs 0.673
+('md', 'sim') MAE pub 0.0090 full 0.0117 max pub 0.023 full 0.031
+('ridge', 'sim') MAE pub 0.0035 full 0.0056 max pub 0.007 full 0.013
+('md', 'abide') MAE pub 0.0050 full 0.0044 max pub 0.016 full 0.013
+('ridge', 'abide') MAE pub 0.0242 full 0.0262 max pub 0.043 full 0.047
+E2 ['NYU', 'USM', 'YALE'] c_e 0.028 [5.69020e+01 5.21000e-01 5.23000e-01 5.18000e-01 5.19226e+02 5.64000e-01
+ 5.68000e-01 5.43000e-01]
+E2 ['USM', 'NYU', 'MAX_MUN'] c_e 0.029 [6.86050e+01 5.24000e-01 5.26000e-01 5.28000e-01 6.94338e+02 5.77000e-01
+ 5.82000e-01 5.89000e-01]
+E2 ['USM', 'UM_1', 'TRINITY'] c_e 0.037 [ 20.083   0.516   0.517   0.523 465.042   0.575   0.582   0.563]
+E2 ['NYU', 'MAX_MUN', 'LEUVEN_2'] c_e 0.022 [5.26810e+01 5.17000e-01 5.18000e-01 5.26000e-01 5.53955e+02 5.56000e-01
+ 5.58000e-01 5.67000e-01]
+E2 ['USM', 'MAX_MUN', 'LEUVEN_1'] c_e 0.037 [ 31.776   0.52    0.521   0.511 441.712   0.573   0.579   0.554]
+E2 ['NYU', 'PITT', 'SBL'] c_e 0.021 [8.92390e+01 5.21000e-01 5.22000e-01 5.26000e-01 5.96691e+02 5.55000e-01
+ 5.58000e-01 5.46000e-01]
+E2 ['USM', 'PITT', 'UCLA_1'] c_e 0.025 [3.8587e+01 5.1600e-01 5.1700e-01 4.9000e-01 5.5202e+02 5.6100e-01
+ 5.6500e-01 5.1400e-01]
+E2 ['NYU', 'MAX_MUN', 'UCLA_1'] c_e 0.036 [5.88020e+01 5.26000e-01 5.28000e-01 5.17000e-01 6.56132e+02 5.86000e-01
+ 5.94000e-01 5.60000e-01]
+E2 ['USM', 'TRINITY', 'LEUVEN_1'] c_e 0.020 [ 33.81    0.513   0.514   0.518 310.638   0.539   0.541   0.516]
+E2 ['NYU', 'UM_1', 'MAX_MUN'] c_e 0.022 [4.35750e+01 5.16000e-01 5.17000e-01 5.34000e-01 5.43585e+02 5.56000e-01
+ 5.58000e-01 5.51000e-01]
+E2 mean [4.94060e+01 5.19000e-01 5.20000e-01 5.19000e-01 5.33334e+02 5.64000e-01
+ 5.69000e-01 5.50000e-01] MAE md pub/full 0.0096 0.0095 ridge 0.019 0.0216

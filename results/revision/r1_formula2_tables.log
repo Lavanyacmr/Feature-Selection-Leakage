@@ -1,0 +1,45 @@
+sim equal 1/2 mean difference observed 0.5543 v46 0.5525 full 0.5543
+sim equal 1/2 ridge observed 0.5526 v46 0.5521 full 0.5539
+sim equal 1/3 mean difference observed 0.5657 v46 0.5561 full 0.5580
+sim equal 1/3 ridge observed 0.5631 v46 0.5556 full 0.5575
+sim mild mean difference observed 0.5816 v46 0.5861 full 0.5891
+sim mild ridge observed 0.5830 v46 0.5854 full 0.5885
+sim moderate mean difference observed 0.6624 v46 0.6682 full 0.6741
+sim moderate ridge observed 0.6696 v46 0.6670 full 0.6729
+sim strong mean difference observed 0.8655 v46 0.8889 full 0.8968
+sim strong ridge observed 0.8825 v46 0.8872 full 0.8951
+abide equal 1/2 mean difference observed 0.4980 v46 0.4992 full 0.4992
+abide equal 1/2 ridge observed 0.4794 v46 0.4965 full 0.4965
+abide mild mean difference observed 0.5050 v46 0.5034 full 0.5034
+abide mild ridge observed 0.5060 v46 0.5155 full 0.5155
+abide strong mean difference observed 0.5571 v46 0.5489 full 0.5488
+abide strong ridge observed 0.6765 v46 0.7136 full 0.7133
+abide equal 1/3 mean difference observed 0.4889 v46 0.4992 full 0.4992
+abide equal 1/3 ridge observed 0.4842 v46 0.4963 full 0.4963
+abide moderate mean difference observed 0.5136 v46 0.5133 full 0.5133
+abide moderate ridge observed 0.5430 v46 0.5610 full 0.5609
+five five sites, unequal sizes, moderate mean difference observed 0.5195 v46 0.5167 full 0.5175
+five five sites, unequal sizes, moderate ridge observed 0.5487 v46 0.5767 full 0.5804
+five five sites, unequal sizes, strong mean difference observed 0.5755 v46 0.5599 full 0.5625
+five five sites, unequal sizes, strong ridge observed 0.7195 v46 0.7547 full 0.7640
+twelve twelve small sites, moderate mean difference observed 0.5190 v46 0.5159 full 0.5162
+twelve twelve small sites, moderate ridge observed 0.5505 v46 0.5679 full 0.5693
+twelve twelve small sites, strong mean difference observed 0.5546 v46 0.5529 full 0.5540
+twelve twelve small sites, strong ridge observed 0.6726 v46 0.7158 full 0.7198
+mean difference sim {'v46': '0.0090 max 0.023 bias +0.0045', 'full': '0.0117 max 0.031 bias +0.0086', 'no_cov': '0.0219 max 0.069 bias +0.0191', 'no_var': '0.0426 max 0.066 bias -0.0412', 'independent': '0.0102 max 0.027 bias +0.0061'}
+mean difference abide {'v46': '0.0050 max 0.016 bias -0.0024', 'full': '0.0044 max 0.013 bias -0.0019', 'no_cov': '0.0032 max 0.010 bias +0.0022', 'no_var': '0.0071 max 0.021 bias -0.0042', 'independent': '0.2166 max 0.423 bias +0.2139'}
+ridge sim {'v46': '0.0035 max 0.007 bias -0.0007', 'full': '0.0056 max 0.013 bias +0.0034', 'no_cov': '0.0159 max 0.051 bias +0.0140', 'no_var': '0.0460 max 0.063 bias -0.0460', 'independent': '0.0044 max 0.010 bias +0.0019'}
+ridge abide {'v46': '0.0242 max 0.043 bias +0.0242', 'full': '0.0262 max 0.047 bias +0.0262', 'no_cov': '0.0405 max 0.089 bias +0.0405', 'no_var': '0.0176 max 0.038 bias +0.0169', 'independent': '0.1640 max 0.305 bias +0.1640'}
+largest change v4.6 to v5.0 0.009243340038108228
+['NYU', 'USM', 'YALE'] md 0.523 / 0.518 ridge 0.568 / 0.543
+['USM', 'NYU', 'MAX_MUN'] md 0.526 / 0.528 ridge 0.582 / 0.589
+['USM', 'UM_1', 'TRINITY'] md 0.517 / 0.523 ridge 0.582 / 0.563
+['NYU', 'MAX_MUN', 'LEUVEN_2'] md 0.518 / 0.526 ridge 0.558 / 0.567
+['USM', 'MAX_MUN', 'LEUVEN_1'] md 0.521 / 0.511 ridge 0.579 / 0.554
+['NYU', 'PITT', 'SBL'] md 0.522 / 0.526 ridge 0.558 / 0.546
+['USM', 'PITT', 'UCLA_1'] md 0.517 / 0.490 ridge 0.565 / 0.514
+['NYU', 'MAX_MUN', 'UCLA_1'] md 0.528 / 0.517 ridge 0.594 / 0.560
+['USM', 'TRINITY', 'LEUVEN_1'] md 0.514 / 0.518 ridge 0.541 / 0.516
+['NYU', 'UM_1', 'MAX_MUN'] md 0.517 / 0.534 ridge 0.558 / 0.551
+average {'md_full': 0.5203337710286194, 'md_obs': 0.5190357951495634, 'ri_full': 0.5685479075902078, 'ri_obs': 0.5501548357975893} MAE [0.009549352052006032, 0.02163909362379689]
+three cohorts {'md': {'full': 0.2258701911501245, 'v46': 0.15803626993790845, 'observed': 0.18670243009808227, 'se': 0.005340105761988635, 'pe': 1000.6666666666666, 'no_var': 0.5196056364842325}, 'ridge': {'full': 0.20127090306663345, 'v46': 0.1325981470630124, 'observed': 0.14829514468355046, 'se': 0.004315499800896877, 'pe': 1239.6666666666667, 'no_var': 0.5218171372926658}}

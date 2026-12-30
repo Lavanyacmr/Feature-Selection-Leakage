@@ -1,0 +1,30 @@
+[
+ {
+  "data": "ABIDE",
+  "design": "equal 1/3",
+  "runs": 25,
+  "c": -0.0127,
+  "omega": 0.497,
+  "th_mean_only": 0.5,
+  "ob_mean_only": 0.4944,
+  "th_full": 0.4992,
+  "ob_full": 0.4889,
+  "th_ridge": 0.4963,
+  "ob_ridge": 0.4842,
+  "se": 0.0095
+ },
+ {
+  "data": "ABIDE",
+  "design": "moderate",
+  "runs": 25,
+  "c": -0.0113,
+  "omega": 0.4975,
+  "th_mean_only": 0.5138,
+  "ob_mean_only": 0.5124,
+  "th_full": 0.5136,
+  "ob_full": 0.5136,
+  "th_ridge": 0.5623,
+  "ob_ridge": 0.543,
+  "se": 0.0087
+ }
+]

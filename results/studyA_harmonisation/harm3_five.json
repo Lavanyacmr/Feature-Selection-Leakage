@@ -1,0 +1,30 @@
+[
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, moderate",
+  "runs": 20,
+  "c": 0.0116,
+  "omega": 0.4917,
+  "th_mean_only": 0.51,
+  "ob_mean_only": 0.5125,
+  "th_full": 0.5174,
+  "ob_full": 0.5195,
+  "th_ridge": 0.5798,
+  "ob_ridge": 0.5487,
+  "se": 0.0096
+ },
+ {
+  "data": "five",
+  "design": "five sites, unequal sizes, strong",
+  "runs": 20,
+  "c": 0.0111,
+  "omega": 0.4933,
+  "th_mean_only": 0.5586,
+  "ob_mean_only": 0.5674,
+  "th_full": 0.565,
+  "ob_full": 0.5755,
+  "th_ridge": 0.7723,
+  "ob_ridge": 0.7195,
+  "se": 0.0097
+ }
+]
