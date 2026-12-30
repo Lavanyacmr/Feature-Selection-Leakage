@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leakage calculator</title><style>
+:root{--b:#fff;--t:#1c2430;--m:#5b6675;--l:#cfd6df;--a:#1f5fa8}@media(prefers-color-scheme:dark){:root{--b:#14181e;--t:#e8ecf1;--m:#a3adba;--l:#3a4350;--a:#7db4ee}}
+body{background:var(--b);color:var(--t);font:17px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 16px}h1{font-size:28px;margin:0 0 8px}label{display:block;margin:16px 0 4px;font-weight:600}input{width:100%;box-sizing:border-box;padding:10px;font:inherit;color:inherit;background:transparent;border:1px solid var(--l);border-radius:6px}small,p.n{color:var(--m)}output{display:block;margin:28px 0 8px;padding-top:20px;border-top:2px solid var(--a)}output b{font-size:44px;color:var(--a);display:block;line-height:1.2}</style></head><body>
+<h1>Leakage calculator</h1><p>The AUC to expect with <b>no real signal</b>, if features were chosen using all participants before cross-validation.</p>
+<label for="a">Patients</label><input id="a" type="number" min="5" value="100"><label for="b">Controls</label><input id="b" type="number" min="5" value="100">
+<label for="p">Number of features</label><input id="p" type="number" min="10" value="12720"><small>For R brain regions, connections = R × (R − 1) / 2</small>
+<label for="s">Selection level (p-value)</label><input id="s" type="number" min="0.00001" max="0.5" step="any" value="0.01">
+<output id="o" aria-live="polite"></output>
+<p class="n">This assumes independent features. Real brain connections are correlated, so the true value is often lower, especially in larger samples. It is an expected value, not a strict limit: a trained classifier can exceed it. Use the Python version with your own data for a closer value. A lower result does not prove that a study leaked.</p>
+<script>
+const $=i=>document.getElementById(i),pdf=x=>Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+function cdf(x){if(x<0)return 1-cdf(-x);if(x>8)return 1;let s=x,t=x;for(let k=1;k<200;k++){t*=x*x/(2*k+1);s+=t}return .5+pdf(x)*s}
+function inv(q){let a=0,b=8;for(let i=0;i<80;i++){const m=(a+b)/2;cdf(m)<q?a=m:b=m}return(a+b)/2}
+function auc(n1,n0,p,al){const n=n1+n0,z=inv(1-al/2),m=2*pdf(z)/al,u=(1+2*z*pdf(z)/al)/n;if(u>=1)return NaN;return cdf(Math.sqrt(al*p*m*m/(n*(1-u)))*n/Math.sqrt(2*n1*n0))}
+function go(){const v=['a','b','p','s'].map(i=>+$(i).value),ok=v[0]>=5&&v[1]>=5&&v[2]>=10&&v[3]>0&&v[3]<=.5,r=ok?auc(...v):NaN;$('o').innerHTML=isNaN(r)?'Please check the numbers: the sample may be too small for this selection level.':'Expected AUC from leakage alone<b>'+r.toFixed(2)+'</b>Chance level is 0.50.'}
+if(typeof document!=='undefined'){['a','b','p','s'].forEach(i=>$(i).addEventListener('input',go));go()}
+</script></body></html>

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# participant-level files must not be uploaded
+*.npz
+*.npy
+*.tsv
+*.nii
+*.nii.gz

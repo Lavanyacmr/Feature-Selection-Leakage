@@ -1,0 +1,168 @@
+[
+ {
+  "n1": 20,
+  "n0": 20,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 1.0,
+  "sim_leaky": 1.0,
+  "sd": 0.0,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.492
+ },
+ {
+  "n1": 49,
+  "n0": 20,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 1.0,
+  "sim_leaky": 1.0,
+  "sd": 0.0,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.505
+ },
+ {
+  "n1": 100,
+  "n0": 100,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 1.0,
+  "sim_leaky": 0.999,
+  "sd": 0.001,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.497
+ },
+ {
+  "n1": 250,
+  "n0": 250,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 0.981,
+  "sim_leaky": 0.983,
+  "sd": 0.006,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.505
+ },
+ {
+  "n1": 250,
+  "n0": 750,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 0.955,
+  "sim_leaky": 0.958,
+  "sd": 0.017,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.5
+ },
+ {
+  "n1": 1000,
+  "n0": 1000,
+  "groups": [
+   [
+    12720,
+    0.0
+   ]
+  ],
+  "formula_leaky": 0.849,
+  "sim_leaky": 0.852,
+  "sd": 0.012,
+  "formula_honest": 0.5,
+  "sim_leakfree": 0.508
+ },
+ {
+  "n1": 50,
+  "n0": 50,
+  "groups": [
+   [
+    12465,
+    0.0
+   ],
+   [
+    255,
+    0.2
+   ]
+  ],
+  "formula_leaky": 1.0,
+  "sim_leaky": 1.0,
+  "sd": 0.0,
+  "formula_honest": 0.57,
+  "sim_leakfree": 0.569
+ },
+ {
+  "n1": 100,
+  "n0": 100,
+  "groups": [
+   [
+    12465,
+    0.0
+   ],
+   [
+    255,
+    0.2
+   ]
+  ],
+  "formula_leaky": 1.0,
+  "sim_leaky": 1.0,
+  "sd": 0.0,
+  "formula_honest": 0.638,
+  "sim_leakfree": 0.645
+ },
+ {
+  "n1": 250,
+  "n0": 250,
+  "groups": [
+   [
+    12465,
+    0.0
+   ],
+   [
+    255,
+    0.2
+   ]
+  ],
+  "formula_leaky": 0.998,
+  "sim_leaky": 0.998,
+  "sd": 0.001,
+  "formula_honest": 0.815,
+  "sim_leakfree": 0.784
+ },
+ {
+  "n1": 1000,
+  "n0": 1000,
+  "groups": [
+   [
+    12465,
+    0.0
+   ],
+   [
+    255,
+    0.2
+   ]
+  ],
+  "formula_leaky": 0.993,
+  "sim_leaky": 0.993,
+  "sd": 0.001,
+  "formula_honest": 0.965,
+  "sim_leakfree": 0.965
+ }
+]

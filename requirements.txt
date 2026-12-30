@@ -1,0 +1,12 @@
+# Calculator: numpy only
+numpy
+# Analysis
+scipy
+pandas
+scikit-learn
+matplotlib
+sympy
+# Preprocessing only (large; install if you process the scans yourself)
+# nibabel
+# nilearn
+# antspyx
